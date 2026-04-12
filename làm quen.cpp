@@ -1,8 +1,9 @@
 #include <iostream>
-#include <vector>
 using namespace std;
+
 int main() {
-	int n;
-	cin >> n;
-	return n;
+    int n = 10;
+    a = n + n;
+    cout << "Hellosss, World!" << endl;
+    return 0;
 }
