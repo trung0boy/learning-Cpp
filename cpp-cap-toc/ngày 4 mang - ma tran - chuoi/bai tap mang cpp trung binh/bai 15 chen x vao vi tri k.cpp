@@ -1,6 +1,7 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
+#include <bits/stdc++.h>
+//#include <iostream>
+//#include <vector>
+//#include <algorithm>
 using namespace std;
 
 void input(vector<int> &A, int &n){
@@ -22,11 +23,11 @@ int main(){
 	int n,k;
 	cin >> n;
 	cin >> k;
-	
+
 	vector<int> A;
 	input(A,n);
 	A.insert(A.begin() + k, 99); // them phan tu vao vi tri thu k
 	out(A);
 	return 0;
-	
+
 }
